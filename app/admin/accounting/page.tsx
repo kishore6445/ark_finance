@@ -55,7 +55,7 @@ export default function AccountingMasterPage() {
   const fetchData = async () => {
     setLoading(true)
 
-    // Fetch accounting types
+    // Fetch accounting   types
     const { data: typesData, error: typesError } = await supabase
       .from("accounting_types")
       .select("*")
